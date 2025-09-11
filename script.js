@@ -41,6 +41,9 @@ const detailItems = document.querySelectorAll('.detail-item');
 const skillCategories = document.querySelectorAll('.skill-category');
 const testimonialContent = document.querySelectorAll('.testimonial-content');
 
+
+
+
 // Portfolio Data
 const portfolioData = [
     {
@@ -1091,3 +1094,13 @@ style.textContent = `
     }
 `;
 document.head.appendChild(style);
+
+
+
+
+
+
+
+
+
+
